@@ -5,6 +5,10 @@ import time
 import os
 from datetime import datetime
 import base64
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
 
 # Page configuration
 st.set_page_config(

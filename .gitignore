@@ -5,6 +5,12 @@
 .env.test.local
 .env.production.local
 
+# RAG Storage and Data
+storage/
+data/
+*.pkl
+*.index
+
 # Python
 __pycache__/
 *.py[cod]

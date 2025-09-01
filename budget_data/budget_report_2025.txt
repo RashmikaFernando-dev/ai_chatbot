@@ -1,0 +1,51 @@
+# Budget Analysis Report 2025
+
+## Monthly Budget Overview
+
+### Income
+- Salary: $5,000
+- Freelance: $1,200
+- Investments: $300
+- **Total Income: $6,500**
+
+### Expenses
+- Rent: $1,500
+- Food: $600
+- Transportation: $400
+- Utilities: $200
+- Entertainment: $300
+- Savings: $1,000
+- **Total Expenses: $4,000**
+
+### Net Income
+**Monthly Surplus: $2,500**
+
+## Budget Categories Analysis
+
+### Essential Expenses (60%)
+- Housing: $1,500 (23%)
+- Food: $600 (9%)
+- Transportation: $400 (6%)
+- Utilities: $200 (3%)
+
+### Discretionary Expenses (20%)
+- Entertainment: $300 (5%)
+- Shopping: $200 (3%)
+- Dining out: $300 (5%)
+
+### Savings & Investments (20%)
+- Emergency fund: $500 (8%)
+- Retirement: $500 (8%)
+- Investment portfolio: $300 (5%)
+
+## Financial Goals
+1. Build emergency fund to 6 months of expenses
+2. Increase retirement contributions by 5%
+3. Invest in technology stocks
+4. Reduce dining out expenses by 20%
+
+## Budget Recommendations
+- Continue current savings rate
+- Consider increasing investment allocation
+- Track discretionary spending more closely
+- Review subscription services quarterly
